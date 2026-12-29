@@ -6,11 +6,9 @@ Interactive Power BI dashboard to explore streaming trends, popularity, and audi
 
 ## Tools Used
 - Power BI (DAX, Power Query, Data Modelling)
-- Dataset: [Add source name/link]
+- Dataset: [keep music finding list easily and slicer also work properly]
 
 ## Key Highlights
 - Cleaned and transformed raw data using Power Query
 - Built DAX measures for KPIs and trend comparisons
 
-## Preview
-![Dashboard Preview](./spotify-dashboard.png)
